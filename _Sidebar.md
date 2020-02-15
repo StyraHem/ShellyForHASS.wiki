@@ -1,6 +1,6 @@
 FAQ:
 * [Roller position issues](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ1---Rollers-position-errors)
-* [Slow update for lovelace UI](http://....)
+* [Slow update for lovelace UI](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ2:-Slow-updates-of-lovelave-UI)
 * [Supported devices](http://....)
 
 

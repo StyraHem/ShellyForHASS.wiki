@@ -1,5 +1,6 @@
-FAQ
-* Roller position issues
-* Slow update for lovelace UI
-* Devices supported
-* Prerequisites for ShellyForHASS
+FAQ:
+* [Roller position issues](http://....)
+* [Slow update for lovelace UI](http://....)
+* [Devices supported](http://....)
+* [Prerequisites for ShellyForHASS](http://....)
+

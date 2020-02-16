@@ -1,4 +1,5 @@
-In roder to properly debug your issue, may be necesasry to enable debug log.
+In order to properly debug your issue, may be necessary to enable debug log.
+
 To do so, update your configuration.yaml with the following entry:
 
 ```
@@ -8,4 +9,5 @@ logger:
     pyShelly: debug
 ```
 
-lore ipsum
+If you already have a "logger" entry, just add the last 2 rows.
+

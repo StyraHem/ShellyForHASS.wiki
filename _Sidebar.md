@@ -3,7 +3,7 @@ FAQ:
 * [Slow update for lovelace UI](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ2:-Slow-updates-of-lovelave-UI)
 * [Supported devices](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ3:-Supported-devices)
 * [Enable debug log](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ4:-Enable-debug-log)
-* [Enable beta versions in HACS](https://...)
+* [Enable beta versions in HACS](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ5:-Enable-beta-in-HACS)
 
 
 

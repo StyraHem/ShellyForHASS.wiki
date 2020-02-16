@@ -1,6 +1,6 @@
-If you are experiencing high DB activity or issues with out of range values for your Shelly rollers, please review following information.
+If you are experiencing `high DB activity` or issues with `out of range values` for your Shelly rollers, please review following information.
 
-When accessing http://<shelly ip>/status, you may find one of those values for "current_pos":
+When accessing [http://**your_shelly_ip**/status](http://your_shelly_ip/status), you may find one of those values for "current_pos":
 
 * **-1**  "POSITIONING NOT AVAILABLE" 
      

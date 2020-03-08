@@ -1,0 +1,1 @@
+Join our [Facebook group ShellyForHASS](https://github.com/StyraHem/ShellyForHASS) for support and information.

@@ -14,6 +14,6 @@ If you don't see CoAP-msg under protocols for your entity, then you have to rely
 
 If CoAP-msg doesn't work, you can try to enable/disable IGMP in your router or switch and see if that helps.
 
-For more information see [Trouble shot CoAP messages](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ6:-Trouble-shot-CoAP-messages)
+For more information see "Trouble shot CoAP messages":https://github.com/StyraHem/ShellyForHASS/wiki/FAQ6:-Trouble-shot-CoAP-messages
 
 For further discussion, please post on "Facebook group ShellyForHASS":https://www.facebook.com/groups/shellyforhass

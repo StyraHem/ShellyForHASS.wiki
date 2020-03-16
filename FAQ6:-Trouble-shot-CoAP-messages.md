@@ -1,6 +1,8 @@
-For real-time updates in ShellyForHASS CoAP messages must work in your network.
+For real-time updates in ShellyForHASS, CoAP messages must work in your network.
 
-Every Shelly device sending CoAP messages when a state change and also regularly every 10-20 seconds. ShellyForHASS reads those messages and updates the device state in HA. 
+Every Shelly device sending CoAP messages when a state change and also regularly every 10-20 seconds. ShellyForHASS reads those messages and updates the device state in HA.
+
+In HA every Shelly entry have a protocol attribute that shows what protocols used. If you see CoAP-msg in the list everything is working as it should and you have real-time updates working.
 
 CoAP messages are UDP packages sent on port 5683 to the multicast address 224.0.1.187.
 

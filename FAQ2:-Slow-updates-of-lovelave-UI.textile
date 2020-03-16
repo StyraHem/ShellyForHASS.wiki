@@ -1,0 +1,15 @@
+ShellyforHASS is able to use more than a way to discover and communciate with Shelly devices.
+Results are based on your network Access point, router and configuration.
+
+In order of preference:
+
+* CoAP message
+* CoAP discovery
+* mDNS
+* poll
+
+Only first one is able to give a realtime, in sync feadback between your device and HA.
+
+If you don't see it listed for your entity, then you have to rely on one of the others protocol and give up on real time updates.
+
+For further discussion, please post on Facebook: "ShellyForHASS group":https://www.facebook.com/groups/shellyforhass

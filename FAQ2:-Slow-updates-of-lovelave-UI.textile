@@ -1,4 +1,4 @@
-ShellyforHASS is able to use more than a way to discover and communciate with Shelly devices.
+ShellyforHASS is able to use more than a way to discover and communicate with Shelly devices.
 Results are based on your network Access point, router and configuration.
 
 In order of preference:
@@ -7,10 +7,10 @@ In order of preference:
 * mDNS (only discovery)
 * poll
 
-Only the first one is able to give a realtime in sync feadback between your device and HA. CoAP messages are sent from the Shelly devices when something is updated and aslo repeatly like every 10 seconds. 
+Only the first one is able to give a realtime in sync feedback between your device and HA. CoAP messages are sent from the Shelly devices when something is updated and repeated like every 10 seconds as well.
 
-If you don't see CoAP-msg under protocols for your entity, then you have to rely on polling and give up on real time updates. You can set the scan-interval lower to increese the update but not lower than 5 seconds is recomended.
+If you don't see CoAP-msg under protocols for your entity, then you have to rely on polling and give up on real time updates. You can set the scan-interval lower to increase the update but not lower than 5 seconds is recommended.
 
 If CoAP-msg not working you can try to enable/disable IGMP in your router and switch and see if that helps.
 
-For further discussion, please post on Facebook: "ShellyForHASS group":https://www.facebook.com/groups/shellyforhass
+For further discussion, please post on "Facebook group ShellyForHASS":https://www.facebook.com/groups/shellyforhass

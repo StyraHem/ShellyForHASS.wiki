@@ -12,6 +12,6 @@ CoAP messages are sent from the Shelly devices when something is updated and rep
 
 If you don't see CoAP-msg under protocols for your entity, then you have to rely on polling and give up on real time updates. You can set the scan-interval lower to increase the update but not lower than 5 seconds is recommended.
 
-If CoAP-msg not working you can try to enable/disable IGMP in your router and switch and see if that helps.
+If CoAP-msg doesn't work, you can try to enable/disable IGMP in your router or switch and see if that helps.
 
 For further discussion, please post on "Facebook group ShellyForHASS":https://www.facebook.com/groups/shellyforhass

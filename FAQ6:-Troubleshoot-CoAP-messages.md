@@ -44,6 +44,8 @@ while True:
   print(data)
 ```
 
+You can also try to enter your ip-address in the bind command: ```sock.bind(('1.2.3.4', UDP_PORT))```
+
 If this not working you can try to disable your firewall temporarily or open UDP port 5683 for incoming traffic. If you have multiple network interface on your HA computer you can try to modify the file above to use the right interface. There is lot of examples of this if you google "python IP_ADD_MEMBERSHIP".
 
 If you using docker you can also try this script in HA docker container. 

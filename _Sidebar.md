@@ -7,6 +7,6 @@ FAQ:
 * [Enable beta versions in HACS](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ5:-Enable-beta-in-HACS)
 
 Automation examples:
-* [Brightness](https://github.com/StyraHem/ShellyForHASS/wiki/Example-Automation-Brightness)
+* [Trig on and change brightness](https://github.com/StyraHem/ShellyForHASS/wiki/Example-Automation-Brightness)
 
 

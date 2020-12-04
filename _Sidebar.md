@@ -6,5 +6,7 @@ FAQ:
 * [Enable debug log](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ4:-Enable-debug-log)
 * [Enable beta versions in HACS](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ5:-Enable-beta-in-HACS)
 
+Automation examples:
+* [Brightness](https://github.com/StyraHem/ShellyForHASS/wiki/Example-Automation-Brightness:-Trig and change brightness)
 
 

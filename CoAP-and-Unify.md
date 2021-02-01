@@ -1,4 +1,4 @@
-To enable CoAP in Unify you need to enable the Enhanced Multicast (IGMP) setting for your LAN
+To make CoAP work in Unify you need to enable the Enhanced Multicast (IGMP) setting for your LAN
 
 
 

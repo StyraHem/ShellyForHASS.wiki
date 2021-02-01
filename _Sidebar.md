@@ -5,7 +5,8 @@
 * [Supported devices](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ3:-Supported-devices)
 * [Enable debug log](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ4:-Enable-debug-log)
 * [Enable beta versions in HACS](https://github.com/StyraHem/ShellyForHASS/wiki/FAQ5:-Enable-beta-in-HACS)
-* [CoAP and Unify router/AP] (https://github.com/StyraHem/ShellyForHASS/wiki/CoAP-and-Unify)
+* [CoAP and Unify router/AP](https://github.com/StyraHem/ShellyForHASS/wiki/CoAP-and-Unify)
+
 **Automation examples:**
 * [Brightness - trigger and change](https://github.com/StyraHem/ShellyForHASS/wiki/Example-Automation-Brightness)
 
